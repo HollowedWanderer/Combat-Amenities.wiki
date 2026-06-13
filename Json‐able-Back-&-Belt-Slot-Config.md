@@ -2,7 +2,7 @@
 
 The only difference between the back and belt slot config is the file path, the contents remain the same. I will be referring to the config as only the back slot config for brevity but it will still work with the belt slot.
 
-These files can be places inside of mods of texture packs, and there should be one file per item.
+These files can be places inside of mods and/or inside of texture packs, and there should be one file per item.
 
 The names of these files does not have to be the name of the item it changes, it can be whatever you would like it to be.
 
